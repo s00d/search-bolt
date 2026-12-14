@@ -1,7 +1,7 @@
 [![Release](https://img.shields.io/badge/Download-Release-000081?style=for-the-badge)](https://github.com/s00d/search-bolt/releases)
 [![GitHub issues](https://img.shields.io/github/issues/s00d/search-bolt?style=for-the-badge)](https://github.com/s00d/search-bolt/issues)
 [![GitHub stars](https://img.shields.io/github/stars/s00d/search-bolt?style=for-the-badge)](https://github.com/s00d/search-bolt/stargazers)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # Search Bolt
 
